@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 608 248">
+<defs>
+ <path id="r" fill-rule="evenodd" d="M0 0H82L98 14V51L81 64L100 100H63L46 70H34V100H0ZM34 23V46H60L65 42V27L60 23Z"/>
+ <path id="o" fill-rule="evenodd" d="M0 18L18 0H85L101 15V83L83 100H16L0 85ZM34 29V72L39 76H62L67 71V28L63 24H39Z"/>
+ <path id="b" fill-rule="evenodd" d="M0 0H85L98 12V39L86 49L99 59V86L84 100H0ZM34 21V40H61L65 36V25L60 21ZM34 59V79H61L66 75V63L62 59Z"/>
+ <clipPath id="wear">
+ <path fill-rule="evenodd" clip-rule="evenodd" d="M0 0H608V248H0Z M45 76L222 73L43 81Z M393 85L559 80L562 84Z M27 172L191 168L26 178Z M388 209L596 201L586 205Z M216 139L345 137L219 143Z M50 36L155 35L51 39Z"/>
+ </clipPath>
+</defs>
+<g transform="translate(0 14) rotate(-2 300 118)" clip-path="url(#wear)">
+<g transform="translate(95 1) skewX(-14) scale(1.165 1.09)" fill="#f7f9fc">
+<use href="#r"/><use href="#o" x="105"/><use href="#b" x="213"/><use href="#o" x="318"/>
+<path d="M-50 0H4V9ZM-29 16H2V22ZM-50 96H3V100Z"/>
+</g>
+<g transform="translate(57 116) skewX(-14) scale(.855 1.055)" fill="#ffda00">
+<path d="M-33 0H84V26H34V42H75V66H34V100H0V7ZM91 0H126V100H91Z"/>
+<path transform="translate(134)" d="M0 18L18 0H99V25H39L34 30V72L39 77H67V60H51V40H100V100H16L0 84Z"/>
+<path transform="translate(242)" d="M0 0H34V37H65V0H99V100H65V63H34V100H0Z"/>
+<path transform="translate(348)" d="M0 0H95V26H65V100H30V26H0Z"/>
+<path transform="translate(450)" d="M0 0H86V24H34V38H78V60H34V76H87V100H0Z"/>
+<use href="#r" x="545"/>
+<path d="M502 105H645L639 111ZM-26 100H2V95Z"/>
+</g>
+</g></svg>
